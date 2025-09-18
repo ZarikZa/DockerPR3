@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Rounded MT Bold', 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #fff3e0, #ffecb3);
+    color: #e65100;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: linear-gradient(45deg, #ff6f00, #ff9100);
+    border-radius: 15px;
+    color: white;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 0 #e65100;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    background: #ff6d00;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+}
+
+.nav-btn:hover {
+    background: #e65100;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.nav-btn.active {
+    background: #ffab40;
+    color: #bf360c;
+}
+
+.page {
+    display: block;
+}
+
+.frog-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 15px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ffe0b2;
+}
+
+.frog-image {
+    height: 200px;
+    background-color: #ffe0b2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem;
+    overflow: hidden;
+}
+
+/* Ограничения для изображений лягушек */
+.frog-image img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Классы для разных размеров изображений */
+.img-small {
+    max-width: 150px;
+    max-height: 150px;
+}
+
+.img-medium {
+    max-width: 180px;
+    max-height: 180px;
+}
+
+.img-large {
+    max-width: 200px;
+    max-height: 200px;
+}
+
+.frog-info {
+    padding: 15px;
+    background: #fff8e1;
+}
+
+.frog-name {
+    font-weight: bold;
+    color: #d84315;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.frog-description {
+    color: #6d4c41;
+    line-height: 1.6;
+}
+
+.habitat-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid #ffe0b2;
+}
+
+.habitat-header {
+    background: #ff6d00;
+    color: white;
+    padding: 15px;
+    font-size: 1.3rem;
+}
+
+.habitat-content {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff8e1;
+}
+
+.habitat-info {
+    flex: 1;
+    min-width: 250px;
+    padding: 10px;
+}
+
+.habitat-frogs {
+    flex: 1;
+    min-width: 250px;
+    padding: 10px;
+    background: #ffecb3;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8d6e63;
+    margin-top: 30px;
+    border-top: 1px solid #ffe0b2;
+}
+
+@media (max-width: 768px) {
+    .habitat-content {
+        flex-direction: column;
+    }
+    
+    .frog-card {
+        flex-direction: column;
+    }
+    
+    /* Адаптивные размеры изображений для мобильных */
+    .img-small {
+        max-width: 120px;
+        max-height: 120px;
+    }
+
+    .img-medium {
+        max-width: 150px;
+        max-height: 150px;
+    }
+
+    .img-large {
+        max-width: 180px;
+        max-height: 180px;
+    }
+}
+
+.frog-facts {
+    background: #ffecb3;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    border: 2px solid #ffcc80;
+}
+
+.frog-facts h3 {
+    margin-bottom: 15px;
+    color: #d84315;
+}
+
+.facts-list {
+    list-style-type: none;
+}
+
+.facts-list li {
+    padding: 10px;
+    border-bottom: 1px dashed #ffb74d;
+    color: #6d4c41;
+}
+
+.facts-list li:last-child {
+    border-bottom: none;
+}

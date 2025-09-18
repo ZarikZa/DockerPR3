@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир милых лягушечек - Виды</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Мир милых лягушечек</h1>
+            <p class="subtitle">Исследуйте удивительный мир земноводных</p>
+        </header>
+        
+        <nav>
+            <a href="index.html" class="nav-btn">Главная</a>
+            <a href="species.html" class="nav-btn active">Виды лягушек</a>
+            <a href="habatatis.html" class="nav-btn">Места обитания</a>
+        </nav>
+        
+        <div class="page active">
+            <div class="frog-card">
+                <div class="frog-image">
+                    <img src="images/forestfrog.jpeg" alt="Древесная лягушка" class="img-medium">
+                </div>
+                <div class="frog-info">
+                    <div class="frog-name">Древесная лягушка</div>
+                    <div class="frog-description">
+                        <p>Древесные лягушки известны своими липкими дисками на пальцах, которые позволяют им лазить по деревьям и листьям. Они обычно имеют ярко-зеленую окраску, что помогает им маскироваться в листве.</p>
+                        <p>Эти лягушки обитают в теплых регионах по всему миру и известны своими громкими песнями в брачный период.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="frog-card">
+                <div class="frog-image">
+                    <img src="images/redfrog.jpeg" alt="Лягушка-помидор" class="img-large">
+                </div>
+                <div class="frog-info">
+                    <div class="frog-name">Лягушка-помидор</div>
+                    <div class="frog-description">
+                        <p>Свое название эта лягушка получила благодаря ярко-красной или оранжевой окраске и округлой форме тела, напоминающей помидор. Обитает только на Мадагаскаре.</p>
+                        <p>Когда лягушка-помидор чувствует угрозу, она выделяет липкую слизь через кожу, которая помогает защититься от predators.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="frog-card">
+                <div class="frog-image">
+                    <img src="images/yellowfrog.jpeg" alt="Золотая мантелла" class="img-small">
+                </div>
+                <div class="frog-info">
+                    <div class="frog-name">Золотая мантелла</div>
+                    <div class="frog-description">
+                        <p>Эта маленькая ярко-желтая или оранжевая лягушка обитает только на Мадагаскаре. Несмотря на свою безобидную внешность, ее кожа содержит токсины для защиты от хищников.</p>
+                        <p>Золотые мантеллы активны днем и питаются в основном мелкими насекомыми.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Мир милых лягушечек. Все права защищены.</p>
+            <p>Сайт создан для любителей земноводных</p>
+        </footer>
+    </div>
+
+    <script>
+        // Простой скрипт для демонстрации работы с изображениями
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('.frog-image img');
+            
+            images.forEach(img => {
+                img.addEventListener('load', function() {
+                    console.log(`Изображение загружено: ${img.naturalWidth}×${img.naturalHeight}px (ограничено до: ${img.width}×${img.height}px)`);
+                });
+                
+                img.addEventListener('error', function() {
+                    console.log('Ошибка загрузки изображения');
+                    // Замена на эмодзи в случае ошибки загрузки
+                    img.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><text y="50%" x="50%" dominant-baseline="middle" text-anchor="middle" font-size="50">🐸</text></svg>';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
